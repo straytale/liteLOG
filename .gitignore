@@ -1,0 +1,32 @@
+# Build output
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Compiled binaries (direct gcc output)
+example
+test
+test_api
+test_multi_tu
+
+# Log artifacts produced by the example and tests
+log.bin
+log.json
+test_recovery/
+*.bin
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / OS noise
+*~
+*.swp
+.DS_Store
+*:Zone.Identifier
